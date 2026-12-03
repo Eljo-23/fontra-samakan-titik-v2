@@ -1,0 +1,5 @@
+{
+  "name": "Samakan Titik",
+  "init": "init.js",
+  "function": "initPlugin"
+}
